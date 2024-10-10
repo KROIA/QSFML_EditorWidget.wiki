@@ -39,15 +39,8 @@ This library is used to create simulations or simple games. It doesn't have all 
 
 ### Learn more about the most important classes:
 
- <img src="Images/Icons/gears.png" alt="Icon"  width="40" style="vertical-align:middle;"> **[Scene](https://github.com/KROIA/QSFML_EditorWidget/wiki/Scene)**<br>
- <img src="Images/Icons/car.png" alt="Icon"  width="40" style="vertical-align:middle;"> **[GameObject](https://github.com/KROIA/QSFML_EditorWidget/wiki/GameObject)**<br>
- <img src="Images/Icons/Components.png" alt="Icon"  width="40" style="vertical-align:middle;"> **[Component](https://github.com/KROIA/QSFML_EditorWidget/wiki/Component)**<br>
+ <img src="Images/Icons/gears.png" alt="Icon"  width="30" style="vertical-align:middle;"> **[Scene](https://github.com/KROIA/QSFML_EditorWidget/wiki/Scene)**<br>
+ <img src="Images/Icons/car.png" alt="Icon"  width="30" style="vertical-align:middle;"> **[GameObject](https://github.com/KROIA/QSFML_EditorWidget/wiki/GameObject)**<br>
+ <img src="Images/Icons/Components.png" alt="Icon"  width="30" style="vertical-align:middle;"> **[Component](https://github.com/KROIA/QSFML_EditorWidget/wiki/Component)**<br>
 
 
-<img src="Images/Icons/gears.png" alt="Description" width="100" height="100" style="vertical-align:middle;">
-<span style="vertical-align:middle;">This is the text next to the image</span>
-
-<div>
-  <img style="vertical-align:middle" src="https://placehold.it/60x60">
-  <span style="">Works.</span>
-</div>

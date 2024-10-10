@@ -45,5 +45,5 @@ This library is used to create simulations or simple games. It doesn't have all 
 
 
 <img src="Images/Icons/gears.png" alt="Description" width="100" height="100" style="vertical-align:middle;">
-<span>This is the text next to the image</span>
+<span style="vertical-align:middle;">This is the text next to the image</span>
 

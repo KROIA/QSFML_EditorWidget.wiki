@@ -24,6 +24,6 @@
 ## How to use
 
 ### Learn about the most important classes:
-* [Scene](Scene.md)
-* [GameObject](GameObject.md)
-* [Component](Component.md)
+* [Scene](https://github.com/KROIA/QSFML_EditorWidget/wiki/Scene)
+* [GameObject](https://github.com/KROIA/QSFML_EditorWidget/wiki/GameObject)
+* [Component](https://github.com/KROIA/QSFML_EditorWidget/wiki/Component)

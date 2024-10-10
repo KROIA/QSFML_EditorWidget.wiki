@@ -23,7 +23,7 @@
 
 ## How to use
 
-### Learn about the most important classes:
+### Learn more about the most important classes:
 * [Scene](https://github.com/KROIA/QSFML_EditorWidget/wiki/Scene)
 * [GameObject](https://github.com/KROIA/QSFML_EditorWidget/wiki/GameObject)
 * [Component](https://github.com/KROIA/QSFML_EditorWidget/wiki/Component)

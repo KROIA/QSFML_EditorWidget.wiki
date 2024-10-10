@@ -245,7 +245,7 @@ class CustomObject : public QObject, public QSFML::Objects::GameObject
 </tr>
 </table>
 
-
+---
 ## Customize GameObjects without inheritance
 Instead of creating many many derived classes for different GameObjects in your scene, 
 the factory pattern can be used. <br>
@@ -300,6 +300,8 @@ QSFML::Objects::GameObject* ExampleScene::customizedObjectFactory(const std::str
     <img src="Images/MovingSquare1.gif" > 
 </div>
 
+---
+
 ### Custom update function
 What if you want to use the `GameObject::update` function?<br>
 No problem, you can create as many custom update functions for a GameObject as you like.
@@ -323,6 +325,8 @@ QSFML::Objects::GameObject* ExampleScene::customizedObjectFactory(const std::str
     <img src="Images/MovingSquare2.gif" > 
 </div>
 
+---
+
 ### Custom event function
 If you want to process events, you can add a custom event handler function to a GameObject.
 ```c++
@@ -340,6 +344,8 @@ QSFML::Objects::GameObject* ExampleScene::customizedObjectFactory(const std::str
     return object;
 }
 ```
+
+---
 
 ### Custom draw function
 If you want to draw stuff without creating a painter component, just add a draw function.
@@ -365,3 +371,5 @@ QSFML::Objects::GameObject* ExampleScene::customizedObjectFactory(const std::str
 <div align="center">
     <img src="Images/MovingSquare3.gif" > 
 </div>
+
+---

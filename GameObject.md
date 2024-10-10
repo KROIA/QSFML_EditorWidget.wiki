@@ -4,6 +4,9 @@
 - [Hirarchy](#hirarchy)
 - [Predefined GameObjects](#predefined-gameobjects)
 - [Create custom GameObjects](#create-custom-gameobjects)
+  - [MinimalObject](#minimalobject)
+  - [Movable Square](#movable-square)
+- [Customize GameObjects without inheritance](#customize-gameobjects-without-inheritance)
 
 
 ## Hirarchy
@@ -25,6 +28,265 @@ A GameObject will have a `Transform` Component by default when it gets instantia
 * DefaultEditor
 * LineChart
 * RuntimeInfo
-* VisibleCamera
 
 ## Create custom GameObjects
+Create a class that derives from `QSFML::Objects::GameObject`.<br>
+You can use QObjects to receive or send signals.<br>
+Add the macro `OBJECT_DECL(MinimalObject)` with your new Object name to the header, like you do for `Q_OBJECT`.
+In the cpp file, add `OBJECT_IMPL(MinimalObject)`.<br>
+
+### MinimalObject
+This Example creates a GameObject that only prints a message to the console.
+<table>
+<tr>
+<td> MinimalObject.cpp </td> <td> MinimalObject.h </td>
+</tr>
+<tr>
+<td>
+
+```c++
+#include "MinimalObject.h"
+
+OBJECT_IMPL(MinimalObject);
+
+MinimalObject::MinimalObject()
+    : GameObject("MinimalObject")
+{
+
+}
+MinimalObject::MinimalObject(const MinimalObject& other)
+    : GameObject(other)
+{
+
+}
+MinimalObject::~MinimalObject()
+{
+    // Do not delete components which are added to this object.
+    // They will be deleted automatically.
+}
+void MinimalObject::update()
+{
+    logInfo("Update from the MinimalObject");
+}
+
+```
+
+</td>
+<td>
+    
+```c++
+#pragma once
+#include "QSFML_EditorWidget.h"
+#include <QObject>
+
+class MinimalObject : public QSFML::Objects::GameObject
+{
+    OBJECT_DECL(MinimalObject);
+public:
+    MinimalObject();
+    MinimalObject(const MinimalObject& other);
+
+    ~MinimalObject() override;
+
+protected:
+    void update() override;
+
+private:
+
+};
+
+
+
+
+
+```
+</td>
+</tr>
+</table>
+
+---
+
+### Movable Square
+The next example creates a object that draws a green square that always sticks to the mouse position.
+
+<table>
+<tr>
+<td> CustomObject.cpp </td> <td> CustomObject.h </td>
+</tr>
+<tr>
+<td>
+
+```c++
+#include "CustomObject.h"
+
+OBJECT_IMPL(CustomObject);
+
+CustomObject::CustomObject()
+	: QObject()
+	, GameObject("CustomObjectName")
+{
+    // Create a square shape
+    m_shape = new QSFML::Components::Shape();
+    m_shape->setPoints({
+        {-50, -50},
+        {50, -50},
+        {50, 50},
+        {-50, 50},
+        {-50, -50}});
+    m_shape->setFillColor(sf::Color::Green);
+    m_shape->setFill(true);
+
+    // Create a mouse follower component
+    m_mouseFollower = new QSFML::Components::MouseFollower();
+    connect(m_mouseFollower, &QSFML::Components::MouseFollower::mousePosChanged,
+            this, &CustomObject::mousePosChanged);
+
+    // Add the components to this object.
+    addComponent(m_shape);
+    addComponent(m_mouseFollower);
+}
+CustomObject::CustomObject(const CustomObject& other)
+	: QObject()
+	, GameObject("CustomObjectName")
+{
+    // Create a square shape
+    m_shape = new QSFML::Components::Shape(*other.m_shape);
+
+    // Create a mouse follower component
+    m_mouseFollower = new QSFML::Components::MouseFollower();
+    connect(m_mouseFollower, &QSFML::Components::MouseFollower::mousePosChanged,
+            this, &CustomObject::mousePosChanged);
+
+    // Add the components to this object.
+    addComponent(m_shape);
+    addComponent(m_mouseFollower);
+}
+
+CustomObject::~CustomObject()
+{
+    // Do not delete components which are added to this object.
+    // They will be deleted automatically.
+}
+
+void CustomObject::mousePosChanged(const sf::Vector2f& worldPos,
+					 const sf::Vector2i& pixelPos)
+{
+    // Set the position of this object to the mouse position
+    this->setPosition(worldPos);
+}
+```
+
+</td>
+<td>
+    
+```c++
+#pragma once
+#include "QSFML_EditorWidget.h"
+#include <QObject>
+
+class CustomObject : public QObject, public QSFML::Objects::GameObject
+{
+    Q_OBJECT
+    OBJECT_DECL(CustomObject);
+    public:
+    CustomObject();
+    CustomObject(const CustomObject &other);
+
+    ~CustomObject() override;
+
+    private slots:
+    void mousePosChanged(const sf::Vector2f& worldPos,
+                         const sf::Vector2i& pixelPos);
+
+    private:
+    QSFML::Components::Shape *m_shape;
+    QSFML::Components::MouseFollower *m_mouseFollower;
+};
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+```
+</td>
+</tr>
+</table>
+
+
+## Customize GameObjects without inheritance
+Instead of creating many many derived classes for different GameObjects in your scene, 
+the factory pattern can be used. The next example creates the same object with a green square that gets moved by the mouse,
+just like the last example.
+
+> :bulb: **Component lifetime**
+> You don't have to worry about deleting components at the end of the program, <br>
+> A component is deleted from the object that contains it.
+
+```c++
+QSFML::Objects::GameObject* ExampleScene::customizedObjectFactory(const std::string& name)
+{
+    // Instantiate a GameObject with the given name
+    QSFML::Objects::GameObject* object = new QSFML::Objects::GameObject(name);
+
+    // Create Components
+    //   Create a square shape
+    QSFML::Components::Shape* shape = new QSFML::Components::Shape();
+    shape->setPoints({
+        {-50, -50},
+        {50, -50},
+        {50, 50},
+        {-50, 50},
+        {-50, -50}
+        });
+    shape->setFillColor(sf::Color::Green);
+    shape->setFill(true);
+
+    //   Create a mouse follower component
+    QSFML::Components::MouseFollower* mouseFollower = new QSFML::Components::MouseFollower();
+
+   
+    // Create a lamda function to handle the mouse move event
+    QObject::connect(mouseFollower, &QSFML::Components::MouseFollower::mousePosChanged, 
+                     [object](const sf::Vector2f& worldPos, const sf::Vector2i& pixelPos) 
+        {
+            // Set the position of this object to the mouse position
+            object->setPosition(worldPos);
+        });
+
+    // Add the components to the object
+    object->addComponent(shape);
+    object->addComponent(mouseFollower);
+
+    return object;
+}
+```

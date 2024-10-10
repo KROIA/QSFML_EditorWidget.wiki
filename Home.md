@@ -3,9 +3,9 @@
 - [About](#about)
 - [Features](#features)
 - [Installation](#installation)
-  - [Dependencies](#dependencies)
+    - [Dependencies](#dependencies)
 - [How to use](#how-to-use)
-  - [Learn more about the most important classes:](#learn-more-about-the-most-important-classes)
+    - [Learn more about the most important classes:](#learn-more-about-the-most-important-classes)
 
 
 
@@ -28,15 +28,19 @@ This library is used to create simulations or simple games. It doesn't have all 
 
 
 ## Installation
-### Dependencies
+#### Dependencies
 
 * <img src="Images/Icons/arrows.png" alt="Easy Profiler"  width="40" style="vertical-align:middle;"> [easy_profiler](https://github.com/yse/easy_profiler.git) to enable performace profiling<br>
 * <img src="Images/Icons/chat.png" alt="Logger"  width="40" style="vertical-align:middle;"> [Logger](https://github.com/KROIA/Logger.git) to create log messages to the console<br>
 * <img src="Images/Icons/sfml-icon-small.png" alt="SFML"  width="40" style="vertical-align:middle;"> [SFML](https://github.com/SFML/SFML.git) as graphics library<br>
-* <img src="Images/Icons/QT.png" alt="QT Framework"  width="40" style="vertical-align:middle;"> [Qt Framework](https://www.qt.io/download-dev)<br>
-## How to use
+* <img src="Images/Icons/QT.png" alt="QT Framework"  width="40" style="vertical-align:middle;"> [Qt Framework](https://www.qt.io/download-dev) and [Qt VisualStudio Tools](https://marketplace.visualstudio.com/items?itemName=TheQtCompany.QtVisualStudioTools2022)<br>
 
-### Learn more about the most important classes:
+Download this repository and open the CMake Project with Visual Studio.<br>
+After CMake has configured the Project, press **build->install**.<br>
+This will build all targets and copies the nessesarry QT dll's to the build directory. 
+
+## How to use
+#### Learn more about the most important classes:
 
 > <img src="Images/Icons/gears.png" alt="Icon"  width="30" style="vertical-align:middle;"> **[Scene](https://github.com/KROIA/QSFML_EditorWidget/wiki/Scene)**<br>
 

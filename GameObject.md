@@ -7,6 +7,9 @@
   - [MinimalObject](#minimalobject)
   - [Movable Square](#movable-square)
 - [Customize GameObjects without inheritance](#customize-gameobjects-without-inheritance)
+  - [Custom update function](#custom-update-function)
+  - [Custom event function](#custom-event-function)
+  - [Custom draw function](#custom-draw-function)
 
 
 ## Hirarchy
@@ -122,8 +125,8 @@ The next example creates a object that draws a green square that always sticks t
 OBJECT_IMPL(CustomObject);
 
 CustomObject::CustomObject()
-	: QObject()
-	, GameObject("CustomObjectName")
+    : QObject()
+    , GameObject("CustomObjectName")
 {
     // Create a square shape
     m_shape = new QSFML::Components::Shape();
@@ -146,8 +149,8 @@ CustomObject::CustomObject()
     addComponent(m_mouseFollower);
 }
 CustomObject::CustomObject(const CustomObject& other)
-	: QObject()
-	, GameObject("CustomObjectName")
+    : QObject()
+    , GameObject("CustomObjectName")
 {
     // Create a square shape
     m_shape = new QSFML::Components::Shape(*other.m_shape);
@@ -245,12 +248,18 @@ class CustomObject : public QObject, public QSFML::Objects::GameObject
 
 ## Customize GameObjects without inheritance
 Instead of creating many many derived classes for different GameObjects in your scene, 
-the factory pattern can be used. The next example creates the same object with a green square that gets moved by the mouse,
+the factory pattern can be used. <br>
+The next example creates the same object with a green square that gets moved by the mouse,
 just like the last example.
 
-> :bulb: **Component lifetime**
+> :bulb: **Component lifetime**<br>
 > You don't have to worry about deleting components at the end of the program, <br>
 > A component is deleted from the object that contains it.
+
+
+<table>
+<tr>
+<td>
 
 ```c++
 QSFML::Objects::GameObject* ExampleScene::customizedObjectFactory(const std::string& name)
@@ -290,3 +299,106 @@ QSFML::Objects::GameObject* ExampleScene::customizedObjectFactory(const std::str
     return object;
 }
 ```
+
+</td>
+<td>
+    
+<div align="center">
+    <img src="Images/MovingSquare1.gif" > 
+</div>
+
+</td>
+</tr>
+</table>
+
+
+
+
+
+### Custom update function
+What if you want to use the `GameObject::update` function?<br>
+No problem, you can create as many custom update functions for a GameObject as you like.
+<table>
+<tr>
+<td>
+
+```c++
+QSFML::Objects::GameObject* ExampleScene::customizedObjectFactory(const std::string& name)
+{
+    // Instantiate a GameObject with the given name
+    QSFML::Objects::GameObject* object = new QSFML::Objects::GameObject(name);
+
+    object->addUpdateFunction([](GameObject& obj)
+    {
+        // param obj is a reference to the object (replacement for the this pointer)
+        obj.rotate(1);
+    });
+
+    return object;
+}
+```
+</td>
+<td>
+    
+<div align="center">
+    <img src="Images/MovingSquare2.gif" > 
+</div>
+
+</td>
+</tr>
+</table>
+
+
+### Custom event function
+If you want to process events, you can add a custom event handler function to a GameObject.
+```c++
+QSFML::Objects::GameObject* ExampleScene::customizedObjectFactory(const std::string& name)
+{
+    // Instantiate a GameObject with the given name
+    QSFML::Objects::GameObject* object = new QSFML::Objects::GameObject(name);
+
+    object->addEventFunction([](GameObject& obj, const std::unordered_map<CameraWindow*, std::vector<sf::Event>>& events)
+    {
+        // Custom event handler
+        obj.logInfo("Events: " + std::to_string(events.size()));
+    });
+
+    return object;
+}
+```
+
+### Custom draw function
+If you want to draw stuff without creating a painter component, just add a draw function.
+<table>
+<tr>
+<td>
+
+```c++
+QSFML::Objects::GameObject* ExampleScene::customizedObjectFactory(const std::string& name)
+{
+    // Instantiate a GameObject with the given name
+    QSFML::Objects::GameObject* object = new QSFML::Objects::GameObject(name);
+
+    object->addDrawFunction([](const GameObject& obj, sf::RenderTarget& target, sf::RenderStates states)
+	{
+        // Custom draw function
+        sf::CircleShape circle(25);
+        circle.setFillColor(sf::Color::Red);
+        circle.setOrigin(25, 25);
+        circle.setPosition(25, 0);
+        target.draw(circle, states);
+	});
+
+    return object;
+}
+```
+</td>
+<td>
+    
+<div align="center">
+    <img src="Images/MovingSquare3.gif" > 
+</div>
+
+</td>
+</tr>
+</table>

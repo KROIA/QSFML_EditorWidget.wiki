@@ -9,8 +9,8 @@
 A Scene is the engine of the library. It handles all the objects and updating stuff.
 
 <picture>
-	<source media="(prefers-color-scheme: dark)" srcset="Images/HirarchyDM.png" width="1000">
-	<img align="left" alt="a" src="Images/HirarchyLM.png" width="1000">
+	<source media="(prefers-color-scheme: dark)" srcset="Images/HirarchyDM.png" width="100">
+	<img align="left" alt="a" src="Images/HirarchyLM.png" width="100">
 </picture>
 
 

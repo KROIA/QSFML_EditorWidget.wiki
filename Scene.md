@@ -14,8 +14,8 @@ A Scene is the engine of the library. It handles all the objects and updating st
 ---
 |||
 |:-------------------------|:-----------------------------------------:|
-| **Scene hirarchy**<br> The picture shows the Hirarchy of Objects inside a Scene. The topmost GameObjects in the tree hirarchy are called the root objects. | <picture align="center"><source media="(prefers-color-scheme: dark)" srcset="Images/HirarchyDM.png" width="1000"><img align="left" alt="a" src="Images/HirarchyLM.png" width="1000"></picture> |
-| **Update loop**<br> The Scene is updaded using a QTimer, the update loop is shown in the picture. | <picture align="center"><source media="(prefers-color-scheme: dark)" srcset="Images/UpdateLoopSingleDM.png" width="200"><img align="left" alt="a" src="Images/UpdateLoopSingleLM.png" width="200"></picture> |
+| **Scene hirarchy**<br> The picture shows the Hirarchy of Objects inside a Scene. The topmost GameObjects in the tree hirarchy are called the root objects. | <picture align="center"><source media="(prefers-color-scheme: dark)" srcset="Images/HirarchyDM.png" width="1000"><img alt="a" src="Images/HirarchyLM.png" width="1000"></picture> |
+| **Update loop**<br> The Scene is updaded using a QTimer, the update loop is shown in the picture. | <picture align="center"><source media="(prefers-color-scheme: dark)" srcset="Images/UpdateLoopSingleDM.png" width="200"><img alt="a" src="Images/UpdateLoopSingleLM.png" width="200"></picture> |
 
 
 

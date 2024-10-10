@@ -38,6 +38,6 @@ This library is used to create simulations or simple games. It doesn't have all 
 ## How to use
 
 ### Learn more about the most important classes:
- <img src="Images/Icons/gears.png" alt="QT Framework"  width="40" style="vertical-align:middle;"> **[Scene](https://github.com/KROIA/QSFML_EditorWidget/wiki/Scene)**
- <img src="Images/Icons/Car.png" alt="QT Framework"  width="40" style="vertical-align:middle;"> **[GameObject](https://github.com/KROIA/QSFML_EditorWidget/wiki/GameObject)**
- <img src="Images/Icons/Components.png" alt="QT Framework"  width="40" style="vertical-align:middle;"> **[Component](https://github.com/KROIA/QSFML_EditorWidget/wiki/Component)**
+ <img src="Images/Icons/gears.png" alt="QT Framework"  width="40" style="vertical-align:middle;"> **[Scene](https://github.com/KROIA/QSFML_EditorWidget/wiki/Scene)**<br>
+ <img src="Images/Icons/car.png" alt="QT Framework"  width="40" style="vertical-align:middle;"> **[GameObject](https://github.com/KROIA/QSFML_EditorWidget/wiki/GameObject)**<br>
+ <img src="Images/Icons/Components.png" alt="QT Framework"  width="40" style="vertical-align:middle;"> **[Component](https://github.com/KROIA/QSFML_EditorWidget/wiki/Component)**<br>

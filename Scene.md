@@ -8,6 +8,11 @@
 
 A Scene is the engine of the library. It handles all the objects and updating stuff.
 
+<picture>
+	<source media="(prefers-color-scheme: dark)" srcset="Images/HirarchyDM.png">
+	<img align="left" alt="a" src="Images/HirarchyLM.png" >
+</picture>
+
 
 ---
 |||
@@ -16,10 +21,7 @@ A Scene is the engine of the library. It handles all the objects and updating st
 | **Update loop**<br> The Scene is updaded using a QTimer, the update loop is shown in the picture. | <img src="Images/UpdateLoopSingleDM.png#gh-dark-mode-only" width="200"><img src="Images/UpdateLoopSingleLM.png#gh-light-mode-only" width="200"> |
 
 
-<picture>
-	<source media="(prefers-color-scheme: dark)" srcset="Images/HirarchyDM.png">
-	<img align="left" alt="a" src="Images/HirarchyLM.png">
-</picture>
+
 
 
 ## Example

@@ -44,6 +44,6 @@ This library is used to create simulations or simple games. It doesn't have all 
  <img src="Images/Icons/Components.png" alt="Icon"  width="40" style="vertical-align:middle;"> **[Component](https://github.com/KROIA/QSFML_EditorWidget/wiki/Component)**<br>
 
 
-<img src="Images/Icons/gears.png" alt="Description" width="100" height="100">
+<img src="Images/Icons/gears.png" alt="Description" width="100" height="100" style="vertical-align:middle;">
 <span>This is the text next to the image</span>
 

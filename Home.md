@@ -29,8 +29,11 @@ This library is used to create simulations or simple games. It doesn't have all 
 
 ## Installation
 ### Dependencies
+
 ><img src="Images/Icons/arrows.png" alt="Easy Profiler"  width="40" style="vertical-align:middle;"> [easy_profiler](https://github.com/yse/easy_profiler.git) to enable performace profiling<br>
+
 ><img src="Images/Icons/chat.png" alt="Logger"  width="40" style="vertical-align:middle;"> [Logger](https://github.com/KROIA/Logger.git) to create log messages to the console<br>
+
 ><img src="Images/Icons/sfml-icon-small.png" alt="SFML"  width="40" style="vertical-align:middle;"> [SFML](https://github.com/SFML/SFML.git) as graphics library<br>
 ><img src="Images/Icons/QT.png" alt="QT Framework"  width="40" style="vertical-align:middle;"> [Qt Framework](https://www.qt.io/download-dev)<br>
 

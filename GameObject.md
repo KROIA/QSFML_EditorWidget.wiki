@@ -9,7 +9,7 @@
 ## Hirarchy
 
 <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="Images/ObjectHirarchyDM.png" width="400">
+    <source align="center" media="(prefers-color-scheme: dark)" srcset="Images/ObjectHirarchyDM.png" width="400">
     <img align="center" alt="a" src="Images/ObjectHirarchyLM.png" width="400">
 </picture><br>
 

@@ -257,9 +257,6 @@ just like the last example.
 > A component is deleted from the object that contains it.
 
 
-<table>
-<tr>
-<td>
 
 ```c++
 QSFML::Objects::GameObject* ExampleScene::customizedObjectFactory(const std::string& name)
@@ -299,28 +296,13 @@ QSFML::Objects::GameObject* ExampleScene::customizedObjectFactory(const std::str
     return object;
 }
 ```
-
-</td>
-<td>
-    
 <div align="center">
     <img src="Images/MovingSquare1.gif" > 
 </div>
 
-</td>
-</tr>
-</table>
-
-
-
-
-
 ### Custom update function
 What if you want to use the `GameObject::update` function?<br>
 No problem, you can create as many custom update functions for a GameObject as you like.
-<table>
-<tr>
-<td>
 
 ```c++
 QSFML::Objects::GameObject* ExampleScene::customizedObjectFactory(const std::string& name)
@@ -337,17 +319,9 @@ QSFML::Objects::GameObject* ExampleScene::customizedObjectFactory(const std::str
     return object;
 }
 ```
-</td>
-<td>
-    
 <div align="center">
     <img src="Images/MovingSquare2.gif" > 
 </div>
-
-</td>
-</tr>
-</table>
-
 
 ### Custom event function
 If you want to process events, you can add a custom event handler function to a GameObject.
@@ -369,10 +343,6 @@ QSFML::Objects::GameObject* ExampleScene::customizedObjectFactory(const std::str
 
 ### Custom draw function
 If you want to draw stuff without creating a painter component, just add a draw function.
-<table>
-<tr>
-<td>
-
 ```c++
 QSFML::Objects::GameObject* ExampleScene::customizedObjectFactory(const std::string& name)
 {
@@ -392,13 +362,6 @@ QSFML::Objects::GameObject* ExampleScene::customizedObjectFactory(const std::str
     return object;
 }
 ```
-</td>
-<td>
-    
 <div align="center">
     <img src="Images/MovingSquare3.gif" > 
 </div>
-
-</td>
-</tr>
-</table>

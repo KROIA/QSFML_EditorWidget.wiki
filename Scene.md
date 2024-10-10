@@ -8,16 +8,13 @@
 
 A Scene is the engine of the library. It handles all the objects and updating stuff.
 
-<picture>
-	<source media="(prefers-color-scheme: dark)" srcset="Images/HirarchyDM.png" width="100">
-	<img align="left" alt="a" src="Images/HirarchyLM.png" width="100">
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="Images/HirarchyDM.png" width="100"><img align="left" alt="a" src="Images/HirarchyLM.png" width="100"></picture>
 
 
 ---
 |||
 |:-------------------------|:-----------------------------------------:|
-| **Scene hirarchy**<br> The picture shows the Hirarchy of Objects inside a Scene. The topmost GameObjects in the tree hirarchy are called the root objects. | <img src="Images/HirarchyDM.png#gh-dark-mode-only" width="1000"><img src="Images/HirarchyLM.png#gh-light-mode-only" width="1000"> |
+| **Scene hirarchy**<br> The picture shows the Hirarchy of Objects inside a Scene. The topmost GameObjects in the tree hirarchy are called the root objects. | <picture><source media="(prefers-color-scheme: dark)" srcset="Images/HirarchyDM.png" width="100"><img align="left" alt="a" src="Images/HirarchyLM.png" width="100"></picture> |
 | **Update loop**<br> The Scene is updaded using a QTimer, the update loop is shown in the picture. | <img src="Images/UpdateLoopSingleDM.png#gh-dark-mode-only" width="200"><img src="Images/UpdateLoopSingleLM.png#gh-light-mode-only" width="200"> |
 
 

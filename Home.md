@@ -48,6 +48,3 @@ This library is used to create simulations or simple games. It doesn't have all 
 > <img src="Images/Icons/car.png" alt="Icon"  width="30" style="vertical-align:middle;"> **[GameObject](https://github.com/KROIA/QSFML_EditorWidget/wiki/GameObject)**<br>
 
 > <img src="Images/Icons/Components.png" alt="Icon"  width="30" style="vertical-align:middle;"> **[Component](https://github.com/KROIA/QSFML_EditorWidget/wiki/Component)**<br>
-
-<img src="Images/Icons/Components.png" alt="Icon"  width="30" style="vertical-align:middle;"><h1 style="font-size:4em; "> Hello World! </h1>
-

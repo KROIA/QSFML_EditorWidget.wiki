@@ -11,7 +11,7 @@
 <picture>
     <source media="(prefers-color-scheme: dark)" srcset="Images/ObjectHirarchyDM.png" width="400">
     <img align="left" alt="a" src="Images/ObjectHirarchyLM.png" width="400">
-</picture>
+</picture><br>
 
 A **GameObject** is the base class for any object that gets added to the Scene.
 GameObjects can contain multiple [Components](Component.md) and child GameObjects.

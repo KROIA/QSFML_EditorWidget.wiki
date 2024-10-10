@@ -383,9 +383,9 @@ QSFML::Objects::GameObject* ExampleScene::customizedObjectFactory(const std::str
 
 ## Change update order
 You can specify how the GameObject processes an update loop. You can define the sequence order for the event, update and draw loop. <br>
-> object->setEventOrder(...)
-> object->setUpdateOrder(...)
-> object->setDrawOrder(...)
+> object->setEventOrder(...)<br>
+> object->setUpdateOrder(...)<br>
+> object->setDrawOrder(...)<br>
 
 The following example shows how you can change the draw order inside the GameObject
 

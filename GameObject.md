@@ -7,6 +7,10 @@
 
 
 ## Hirarchy
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="Images/ObjectHirarchyDM.png" width="100"><img align="left" alt="a" src="Images/ObjectHirarchyLM.png" width="100"></picture>
+
+
 <div style="text-align: center;">
     <img src="Images/ObjectHirarchyDM.png#gh-dark-mode-only" alt="ObjectHirarchy" width="400"/>
     <img src="Images/ObjectHirarchyLM.png#gh-light-mode-only" alt="ObjectHirarchy" width="400"/>

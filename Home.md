@@ -1,23 +1,30 @@
 <!-- omit in toc -->
 # QSFML EditorWidget
 - [About](#about)
+- [Features](#features)
 - [Installation](#installation)
   - [Dependencies](#dependencies)
 - [How to use](#how-to-use)
-  - [Learn about the most important classes:](#learn-about-the-most-important-classes)
+  - [Learn more about the most important classes:](#learn-more-about-the-most-important-classes)
 
 
 
 
 ## About
 >📚 This library was created using the [library template](https://github.com/KROIA/QT_cmake_library_template)
+
 This library is used to create simulations or simple games. It doesn't have all the advanced features that a modern game engine supports, but it is designed to be simple and easy. The idea behind this project is to have a tool that can be used to create simulation environments for AI-based simulations.
 
 ## Features
+* Easy integration into a QT widget
 * GameObjects organized in a tree structure
-* Multithread gameObject updates for complex scenes (if enabled)
+* Multi-threaded GameObject updates for complex scenes (if enabled)
 * GameObjects can be customized without creating an inherited class
-* Components allow you to add
+* Components allow you to add special functionality to a GameObject.
+* Collision detection for polygon shapes using Collider component.
+* Multiple camera views can be used in one scene.
+* Predefined Components ready to use.
+* Disable specific parts of the update loop for all or individual objects to speed up the engine
 
 
 ## Installation
@@ -25,6 +32,8 @@ This library is used to create simulations or simple games. It doesn't have all 
 >:watch: [easy_profiler](https://github.com/yse/easy_profiler.git) to enable performace profiling<br>
 >:pencil2: [Logger](https://github.com/KROIA/Logger.git) to create log messages to the console<br>
 >:movie_camera: [SFML](https://github.com/SFML/SFML.git) as graphics library<br>
+>![Image](Images/QT.png) [Qt Framework](https://www.qt.io/download-dev)<br>
+
 
 
 

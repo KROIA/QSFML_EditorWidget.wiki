@@ -9,8 +9,8 @@
 ## Hirarchy
 
 <picture>
-    <source align="right" media="(prefers-color-scheme: dark)" srcset="Images/ObjectHirarchyDM.png" width="400">
-    <img align="right" alt="a" src="Images/ObjectHirarchyLM.png" width="400">
+    <source align="center" media="(prefers-color-scheme: dark)" srcset="Images/ObjectHirarchyDM.png" width="400">
+    <img align="center" alt="a" src="Images/ObjectHirarchyLM.png" width="400">
 </picture><br>
 
 A **GameObject** is the base class for any object that gets added to the Scene.

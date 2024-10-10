@@ -42,3 +42,9 @@ This library is used to create simulations or simple games. It doesn't have all 
  <img src="Images/Icons/gears.png" alt="Icon"  width="40" style="vertical-align:middle;"> **[Scene](https://github.com/KROIA/QSFML_EditorWidget/wiki/Scene)**<br>
  <img src="Images/Icons/car.png" alt="Icon"  width="40" style="vertical-align:middle;"> **[GameObject](https://github.com/KROIA/QSFML_EditorWidget/wiki/GameObject)**<br>
  <img src="Images/Icons/Components.png" alt="Icon"  width="40" style="vertical-align:middle;"> **[Component](https://github.com/KROIA/QSFML_EditorWidget/wiki/Component)**<br>
+
+
+<div style="display: flex; align-items: center;">
+  <img src="Images/Icons/gears.png" alt="Description" width="100" height="100">
+  <span style="margin-left: 10px;">This is the text next to the image</span>
+</div>

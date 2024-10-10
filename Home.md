@@ -47,20 +47,7 @@ This library is used to create simulations or simple games. It doesn't have all 
 <img src="Images/Icons/gears.png" alt="Description" width="100" height="100" style="vertical-align:middle;">
 <span style="vertical-align:middle;">This is the text next to the image</span>
 
-
-<html>
-<head>
-  <title>Vertically Align Text Next to Image</title>
-  <style>
-    /* Set the image and text to inline elements */
-    img, span {
-      display: inline;
-      vertical-align: middle;
-    }
-  </style>
-</head>
-<body>
-  <img src="Images/Icons/gears.png" alt="Image">
-  <span>Text next to the image.</span>
-</body>
-</html>
+<div>
+  <img style="vertical-align:middle" src="https://placehold.it/60x60">
+  <span style="">Works.</span>
+</div>

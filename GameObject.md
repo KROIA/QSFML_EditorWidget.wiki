@@ -10,6 +10,7 @@
   - [Custom update function](#custom-update-function)
   - [Custom event function](#custom-event-function)
   - [Custom draw function](#custom-draw-function)
+- [Change update order](#change-update-order)
 
 
 ## Hirarchy
@@ -312,6 +313,8 @@ QSFML::Objects::GameObject* ExampleScene::customizedObjectFactory(const std::str
     // Instantiate a GameObject with the given name
     QSFML::Objects::GameObject* object = new QSFML::Objects::GameObject(name);
 
+    ...
+
     object->addUpdateFunction([](GameObject& obj)
     {
         // param obj is a reference to the object (replacement for the this pointer)
@@ -335,6 +338,8 @@ QSFML::Objects::GameObject* ExampleScene::customizedObjectFactory(const std::str
     // Instantiate a GameObject with the given name
     QSFML::Objects::GameObject* object = new QSFML::Objects::GameObject(name);
 
+    ...
+
     object->addEventFunction([](GameObject& obj, const std::unordered_map<CameraWindow*, std::vector<sf::Event>>& events)
     {
         // Custom event handler
@@ -355,6 +360,8 @@ QSFML::Objects::GameObject* ExampleScene::customizedObjectFactory(const std::str
     // Instantiate a GameObject with the given name
     QSFML::Objects::GameObject* object = new QSFML::Objects::GameObject(name);
 
+    ...
+
     object->addDrawFunction([](const GameObject& obj, sf::RenderTarget& target, sf::RenderStates states)
 	{
         // Custom draw function
@@ -371,5 +378,39 @@ QSFML::Objects::GameObject* ExampleScene::customizedObjectFactory(const std::str
 <div align="center">
     <img src="Images/MovingSquare3.gif" > 
 </div>
+
+---
+
+## Change update order
+You can specify how the GameObject processes an update loop. You can define the sequence order for the event, update and draw loop. <br>
+> object->setEventOrder(...)
+> object->setUpdateOrder(...)
+> object->setDrawOrder(...)
+
+The following example shows how you can change the draw order inside the GameObject
+
+```c++
+QSFML::Objects::GameObject* ExampleScene::customizedObjectFactory(const std::string& name)
+{
+    // Instantiate a GameObject with the given name
+    QSFML::Objects::GameObject* object = new QSFML::Objects::GameObject(name);
+
+    ...
+
+    object->setDrawOrder({
+        QSFML::Objects::GameObject::DrawSequenceElement::customDrawFunctions,
+        QSFML::Objects::GameObject::DrawSequenceElement::components,
+        QSFML::Objects::GameObject::DrawSequenceElement::childs
+    });
+
+    return object;
+}
+```
+<div align="center">
+    <img src="Images/MovingSquare4.gif" > 
+</div>
+
+As you can see, the custom draw function that draws the red sircle, is drawn before the component which draws the square. <br>
+This method also allows you to disable some parts of the drawing process by simply not including the sequence element that you do not want to process.
 
 ---

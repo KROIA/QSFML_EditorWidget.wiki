@@ -11,7 +11,7 @@
 
 
 ## About
->📚 This library was created using the [library template](https://github.com/KROIA/QT_cmake_library_template)
+> <img src="Images/Icons/bookshelf.png" alt="QT_cmake_library_template"  width="40" style="vertical-align:middle;"> This library was created using the [library template](https://github.com/KROIA/QT_cmake_library_template)
 
 This library is used to create simulations or simple games. It doesn't have all the advanced features that a modern game engine supports, but it is designed to be simple and easy. The idea behind this project is to have a tool that can be used to create simulation environments for AI-based simulations.
 
@@ -29,17 +29,15 @@ This library is used to create simulations or simple games. It doesn't have all 
 
 ## Installation
 ### Dependencies
->:watch: [easy_profiler](https://github.com/yse/easy_profiler.git) to enable performace profiling<br>
->:pencil2: [Logger](https://github.com/KROIA/Logger.git) to create log messages to the console<br>
->:movie_camera: [SFML](https://github.com/SFML/SFML.git) as graphics library<br>
->![Image](Images/QT.png) [Qt Framework](https://www.qt.io/download-dev)<br>
-
-
+><img src="Images/Icons/arrows.png" alt="Easy Profiler"  width="40" style="vertical-align:middle;"> [easy_profiler](https://github.com/yse/easy_profiler.git) to enable performace profiling<br>
+><img src="Images/Icons/chat.png" alt="Logger"  width="40" style="vertical-align:middle;"> [Logger](https://github.com/KROIA/Logger.git) to create log messages to the console<br>
+><img src="Images/Icons/sfml-icon-small.png" alt="SFML"  width="40" style="vertical-align:middle;"> [SFML](https://github.com/SFML/SFML.git) as graphics library<br>
+><img src="Images/Icons/QT.png" alt="QT Framework"  width="40" style="vertical-align:middle;"> [Qt Framework](https://www.qt.io/download-dev)<br>
 
 
 ## How to use
 
 ### Learn more about the most important classes:
-* [Scene](https://github.com/KROIA/QSFML_EditorWidget/wiki/Scene)
-* [GameObject](https://github.com/KROIA/QSFML_EditorWidget/wiki/GameObject)
-* [Component](https://github.com/KROIA/QSFML_EditorWidget/wiki/Component)
+ <img src="Images/Icons/gears.png" alt="QT Framework"  width="40" style="vertical-align:middle;"> **[Scene](https://github.com/KROIA/QSFML_EditorWidget/wiki/Scene)**
+ <img src="Images/Icons/Car.png" alt="QT Framework"  width="40" style="vertical-align:middle;"> **[GameObject](https://github.com/KROIA/QSFML_EditorWidget/wiki/GameObject)**
+ <img src="Images/Icons/Components.png" alt="QT Framework"  width="40" style="vertical-align:middle;"> **[Component](https://github.com/KROIA/QSFML_EditorWidget/wiki/Component)**

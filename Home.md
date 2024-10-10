@@ -11,6 +11,13 @@
 
 ## About
 >📚 This library was created using the [library template](https://github.com/KROIA/QT_cmake_library_template)
+This library is used to create simulations or simple games. It doesn't have all the advanced features that a modern game engine supports, but it is designed to be simple and easy. The idea behind this project is to have a tool that can be used to create simulation environments for AI-based simulations.
+
+## Features
+* GameObjects organized in a tree structure
+* Multithread gameObject updates for complex scenes (if enabled)
+* GameObjects can be customized without creating an inherited class
+* Components allow you to add
 
 
 ## Installation

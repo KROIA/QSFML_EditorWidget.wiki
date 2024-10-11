@@ -38,6 +38,9 @@ Depending on what your Component should do, you can inherit one of the following
 * `AbstractPressEvent`
 * `QSFML::Utilities::Updatable` (Is not a Component, but can used in a Component)
 
+> Always make sure you add the **`COMPONENT_DECL`** and **`COMPONENT_IMP`** macros in your derived Component. <br>
+> It is used to create the **`clone()`** function which is used when you clone Objects or Components
+
 ### Drawable
 Drawing stuff to the screen is essential in a game/simulation. Use the Drawable Component as a base class to create a custom painter.<br>
 Reimplement the `drawComponent` function to draw your stuff.<br>
@@ -56,7 +59,7 @@ states.transform = sf::Transform::Identity;
 <td>
 
 ```c++
-Component_IMPL(LinePainter)
+COMPONENT_IMPL(LinePainter)
 LinePainter::LinePainter(const std::string &name)
     : Drawable(name)
 {
@@ -116,7 +119,7 @@ class QSFML_EDITOR_WIDGET_EXPORT LinePainter : public Drawable
     public:
         LinePainter(const std::string &name = "LinePainter");
         LinePainter(const LinePainter &other);
-        Component_DECL(LinePainter);
+        COMPONENT_DECL(LinePainter);
        
         .
         .
@@ -191,7 +194,7 @@ namespace QSFML
 {
 namespace Components
 {
-Component_IMPL(MouseFollower)
+COMPONENT_IMPL(MouseFollower)
 MouseFollower::MouseFollower(const std::string &name)
     : QObject()
     , SfEventHandle(name)
@@ -255,7 +258,7 @@ class QSFML_EDITOR_WIDGET_EXPORT MouseFollower : public QObject, public SfEventH
     public:
     MouseFollower(const std::string &name = "MouseFollower");
     MouseFollower(const MouseFollower &other);
-    Component_DECL(MouseFollower);
+    COMPONENT_DECL(MouseFollower);
 
     /**
      * @brief 
@@ -306,7 +309,7 @@ namespace QSFML
 {
 namespace Components
 {
-Component_IMPL(KeyPressEvent)
+COMPONENT_IMPL(KeyPressEvent)
 KeyPressEvent::KeyPressEvent(const std::string &name,
                              sf::Keyboard::Key key)
     : AbstractPressEvent(name)
@@ -370,7 +373,7 @@ class QSFML_EDITOR_WIDGET_EXPORT KeyPressEvent : public AbstractPressEvent
         KeyPressEvent(const std::string &name = "KeyPressEvent",
                       const sf::Keyboard::Key key = sf::Keyboard::Key::Space);
         KeyPressEvent(const KeyPressEvent &other);
-        Component_DECL(KeyPressEvent);
+        COMPONENT_DECL(KeyPressEvent);
 
         void setTriggerKey(sf::Keyboard::Key key);
         sf::Keyboard::Key getTriggerKey() const;
@@ -404,6 +407,7 @@ If you need to update your Component, you have to derive your Component from `QS
 
 ```c++
 ...
+COMPONENT_IMPL(MyUpdatableComp);
 MyUpdatableComp::update()
 {
     // Update stuff
@@ -426,7 +430,7 @@ class MyUpdatableComp : public QSFML::Components::Component, public QSFML::Utili
     public:
         MyUpdatableComp(const std::string &name = "MyUpdatableComp");
         MyUpdatableComp(const MyUpdatableComp &other);
-
+        COMPONENT_DECL(MyUpdatableComp);
     protected:
         /**
          * \brief update will be called once per frame

@@ -36,8 +36,12 @@ A GameObject will have a `Transform` Component by default when it gets instantia
 ## Create custom GameObjects
 Create a class that derives from `QSFML::Objects::GameObject`.<br>
 You can use QObjects to receive or send signals.<br>
-Add the macro `OBJECT_DECL(MinimalObject)` with your new Object name to the header, like you do for `Q_OBJECT`.
-In the cpp file, add `OBJECT_IMPL(MinimalObject)`.<br>
+
+>:warning: **Object declaration macro**
+Add the macro **`OBJECT_DECL(MinimalObject)`** with your new Object name to the header, like you do for **`Q_OBJECT`**.
+In the cpp file, add **`OBJECT_IMPL(MinimalObject)`**.<br>
+The macro implements the **`clone()`** function. It is needed when you want to clone Objects.<br>
+More infos about cloning objects can be found [here](#cloning-objects)
 
 ### MinimalObject
 This Example creates a GameObject that only prints a message to the console.
@@ -85,8 +89,8 @@ void MinimalObject::update()
 
 class MinimalObject : public QSFML::Objects::GameObject
 {
-    OBJECT_DECL(MinimalObject);
 public:
+    OBJECT_DECL(MinimalObject);
     MinimalObject();
     MinimalObject(const MinimalObject& other);
 
@@ -414,3 +418,39 @@ As you can see, the custom draw function that draws the red sircle, is drawn bef
 This method also allows you to disable some parts of the drawing process by simply not including the sequence element that you do not want to process.
 
 ---
+
+
+## Nest objects
+GameObjects are organized in a tree structure. You can add and remove GameObject childs. Transformations are always relative to its parent object. The same applies to Components.
+
+
+## Cloning objects
+Sometime it can be handy to clone objects with they're components and childs. 
+To use the clone feature your Objects must overwrite the clone function. This is done by the macros **`OBJECT_DECL(MinimalObject)`** for class declaration and **`OBJECT_IMPL(MinimalObject)`** for its implementation.<br>
+If you don't want to use the macro, just hardcode the same logic:
+``` C++
+CustomObject* CustomObject::clone() const 
+{ 
+    return new CustomObject(*this); 
+}
+```
+The clone function needs the **copy constructor** to be implemented for your object.<br>
+
+>:warning: **Qt Signals/Slots**
+Cloning a object does not clone the signal/slots connections of the Qt Framework. If you have connected components with the object or something like this, you have to connect them after cloning.
+
+
+``` C++
+void someFunc()
+{
+    GameObject *baseObject = new GameObject();
+    baseObject->addComponent(new Component("SomeComponent"));
+    ...
+    
+    // Apply the changes of the object, otherwise the added components/objects are not cloned
+    baseObject->updateObjectChanges();
+
+    // Create a cloned version
+    GameObject *cloned = baseObject->clone();
+}
+```

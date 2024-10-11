@@ -133,6 +133,7 @@ void ExampleScene::setupScene()
     settings.timing.frameTime = 0.02;
     m_scene = new Scene(ui->SceneWidget, settings);
 
+    // Create Objects and add them to the Scene
     DefaultEditor* defaultEditor = new DefaultEditor();
     m_scene->addObject(defaultEditor);
     m_scene->start();
@@ -176,6 +177,7 @@ private:
     Ui::ExampleScene* ui;
     QSFML::Scene* m_scene = nullptr;
 };
+
 
 
 

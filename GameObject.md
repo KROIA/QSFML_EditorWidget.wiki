@@ -425,7 +425,7 @@ GameObjects are organized in a tree structure. You can add and remove GameObject
 
 
 ## Cloning objects
-Sometime it can be handy to clone objects with they're components and childs. 
+Sometimes it can be handy to clone objects with they're components and childs. 
 To use the clone feature your Objects must overwrite the clone function. This is done by the macros **`OBJECT_DECL(MinimalObject)`** for class declaration and **`OBJECT_IMPL(MinimalObject)`** for its implementation.<br>
 If you don't want to use the macro, just hardcode the same logic:
 ``` C++
@@ -437,7 +437,7 @@ CustomObject* CustomObject::clone() const
 The clone function needs the **copy constructor** to be implemented for your object.<br>
 
 >:warning: **Qt Signals/Slots**
-Cloning a object does not clone the signal/slots connections of the Qt Framework. If you have connected components with the object or something like this, you have to connect them after cloning.
+Cloning a object does not clone the signal/slots connections from the Qt Framework. If you have connected components with the object or something like this, you have to connect them after cloning.
 
 
 ``` C++

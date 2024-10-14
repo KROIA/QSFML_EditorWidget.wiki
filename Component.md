@@ -1,13 +1,23 @@
 <!-- omit in toc -->
 # Component
+
+> <img src="Images/Icons/Components.png" alt="TitleImage"  width="100" style="vertical-align:middle;"> 
+
+---
+
 - [Predefined Components](#predefined-components)
 - [Create new Components](#create-new-components)
   - [Drawable](#drawable)
   - [SfEventHandle](#sfeventhandle)
   - [AbstractPressEvent](#abstractpressevent)
   - [Updatable Component](#updatable-component)
+- [Instantiating Components](#instantiating-components)
+- [Deleting Components](#deleting-components)
+- [Interface to the parent GameObject](#interface-to-the-parent-gameobject)
+- [Logging to console](#logging-to-console)
 
 ---
+
 Components are used to bring live to an GameObject. You can define your own Components.
 
 ## Predefined Components
@@ -36,8 +46,9 @@ Depending on what your Component should do, you can inherit one of the following
 * `Drawable`
 * `SfEventHandle`
 * `AbstractPressEvent`
-* `QSFML::Utilities::Updatable` (Is not a Component, but can used in a Component)
+* `QSFML::Utilities::Updatable` (Is not a Component, but can be used in a Component)
 
+> :warning: **Component declaration macro**<br>
 > Always make sure you add the **`COMPONENT_DECL`** and **`COMPONENT_IMP`** macros in your derived Component. <br>
 > It is used to create the **`clone()`** function which is used when you clone Objects or Components
 
@@ -441,3 +452,69 @@ class MyUpdatableComp : public QSFML::Components::Component, public QSFML::Utili
 </td>
 </tr>
 </table>
+
+
+---
+
+## Instantiating Components
+Components have to be created on the heap.<br>
+Create your Components in the constructor of your GameObject and add them to the GameObject.<br>
+
+
+> :bulb: **Component lifetime**<br>
+> You don't have to worry about deleting Components once you added it to a GameObject, <br>
+> A component is deleted from the object that contains it.
+
+
+```c++
+CustomObject::CustomObject()
+    : QObject()
+    , GameObject("CustomObjectName")
+{
+    // Create a square shape
+    m_shape = new QSFML::Components::Shape();
+    m_shape->setPoints({
+        {-50, -50},
+        {50, -50},
+        {50, 50},
+        {-50, 50},
+        {-50, -50}});
+    m_shape->setFillColor(sf::Color::Green);
+    m_shape->setFill(true);
+
+    // Create a mouse follower component
+    m_mouseFollower = new QSFML::Components::MouseFollower();
+    connect(m_mouseFollower, &QSFML::Components::MouseFollower::mousePosChanged,
+            this, &CustomObject::mousePosChanged);
+
+    // Add the components to this object.
+    addComponent(m_shape);
+    addComponent(m_mouseFollower);
+}
+```
+
+After you added the Components and/or child objects, they are in the queue to be added to the object.<br>
+They are added before the first update call from the Scene.<br> 
+Before that, Components can't be searched from the object.<br>
+If you have to search Components from a object that has not updated its Components, you have to call the `obj->updateObjectChanges()` function.<br>
+
+---
+
+## Deleting Components
+If you need to delete a Component, call the `component->deleteLater()` function.<br>
+This will remove the Component from the GameObject it is contained in and deletes it on the next update of the Scene.<br>
+
+> :warning: Never call **delete** on a Component or GameObject.
+
+
+## Interface to the parent GameObject
+It can be usefull to have access to the GameObject that contains the Component.<br>
+You can call the Parent using `component->getParent()`.<br>
+Some functions are directly connected to the parent.<br>
+For example `getMousePosition()` will call `m_parent->getMousePosition()` from the component.<br>
+Just calling `getMousePosition()` makes it easy to get the mouse position from the parent.<br> 
+Have a look in the `Component.h` for more infos about these functions.<br>
+
+## Logging to console
+[click here to learn more](Logging.md/#logging-in-a-component)
+

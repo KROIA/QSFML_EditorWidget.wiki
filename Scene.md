@@ -1,6 +1,10 @@
 <!-- omit in toc -->
 # Scene
 
+> <img src="Images/Icons/gears.png" alt="TitleImage"  width="100" style="vertical-align:middle;"> 
+
+---
+
 - [Example](#example)
 - [Settings](#settings)
 - [How to set up a Scene](#how-to-set-up-a-scene)

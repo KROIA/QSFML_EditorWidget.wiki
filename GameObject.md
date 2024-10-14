@@ -1,6 +1,9 @@
 <!-- omit in toc -->
 # GameObject
 
+> <img src="Images/Icons/car.png" alt="TitleImage"  width="100" style="vertical-align:middle;"> 
+
+---
 - [Hirarchy](#hirarchy)
 - [Predefined GameObjects](#predefined-gameobjects)
 - [Create custom GameObjects](#create-custom-gameobjects)
@@ -11,6 +14,8 @@
   - [Custom event function](#custom-event-function)
   - [Custom draw function](#custom-draw-function)
 - [Change update order](#change-update-order)
+- [Nest objects](#nest-objects)
+- [Cloning objects](#cloning-objects)
 
 
 ## Hirarchy
@@ -37,11 +42,11 @@ A GameObject will have a `Transform` Component by default when it gets instantia
 Create a class that derives from `QSFML::Objects::GameObject`.<br>
 You can use QObjects to receive or send signals.<br>
 
->:warning: **Object declaration macro**
-Add the macro **`OBJECT_DECL(MinimalObject)`** with your new Object name to the header, like you do for **`Q_OBJECT`**.
-In the cpp file, add **`OBJECT_IMPL(MinimalObject)`**.<br>
-The macro implements the **`clone()`** function. It is needed when you want to clone Objects.<br>
-More infos about cloning objects can be found [here](#cloning-objects)
+>:warning: **Object declaration macro**<br>
+>Add the macro **`OBJECT_DECL(MinimalObject)`** with your new Object name to the header, like you do for **`Q_OBJECT`**.
+>In the cpp file, add **`OBJECT_IMPL(MinimalObject)`**.<br>
+>The macro implements the **`clone()`** function. It is needed when you want to clone Objects.<br>
+>More infos about cloning objects can be found [here](#cloning-objects)
 
 ### MinimalObject
 This Example creates a GameObject that only prints a message to the console.
@@ -256,10 +261,6 @@ Instead of creating many many derived classes for different GameObjects in your 
 the factory pattern can be used. <br>
 The next example creates the same object with a green square that gets moved by the mouse,
 just like the last example.
-
-> :bulb: **Component lifetime**<br>
-> You don't have to worry about deleting components at the end of the program, <br>
-> A component is deleted from the object that contains it.
 
 
 

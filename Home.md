@@ -62,18 +62,22 @@ This library is used to create simulations or simple games. It doesn't have all 
 * <img src="Images/Icons/sfml-icon-small.png" alt="SFML"  width="40" style="vertical-align:middle;"> [SFML](https://github.com/SFML/SFML.git) as graphics library<br>
 * <img src="Images/Icons/QT.png" alt="QT Framework"  width="40" style="vertical-align:middle;"> [Qt Framework](https://www.qt.io/download-dev) and [Qt VisualStudio Tools](https://marketplace.visualstudio.com/items?itemName=TheQtCompany.QtVisualStudioTools2022)<br>
 
-Download this repository and open the CMake Project with Visual Studio.<br>
+Download this repository and open the root CMakeLists.txt Project with Visual Studio.<br>
 After CMake has configured the Project, press **build->install**.<br>
 This will build all targets and copies the nessesarry QT dll's to the build directory. 
 
 ## How to use
 #### Learn more about the most important classes:
 
-> <img src="Images/Icons/gears.png" alt="Icon"  width="30" style="vertical-align:middle;"> **[Scene](https://github.com/KROIA/QSFML_EditorWidget/wiki/Scene)**<br>
+> <img src="Images/Icons/gears.png" alt="Scene"  width="30" style="vertical-align:middle;"> **[Scene](https://github.com/KROIA/QSFML_EditorWidget/wiki/Scene)**<br>
 
-> <img src="Images/Icons/car.png" alt="Icon"  width="30" style="vertical-align:middle;"> **[GameObject](https://github.com/KROIA/QSFML_EditorWidget/wiki/GameObject)**<br>
+> <img src="Images/Icons/car.png" alt="GameObject"  width="30" style="vertical-align:middle;"> **[GameObject](https://github.com/KROIA/QSFML_EditorWidget/wiki/GameObject)**<br>
 
-> <img src="Images/Icons/Components.png" alt="Icon"  width="30" style="vertical-align:middle;"> **[Component](https://github.com/KROIA/QSFML_EditorWidget/wiki/Component)**<br>
+> <img src="Images/Icons/Components.png" alt="Components"  width="30" style="vertical-align:middle;"> **[Component](https://github.com/KROIA/QSFML_EditorWidget/wiki/Component)**<br>
+
+> <img src="Images/Icons/chat.png" alt="Logger"  width="30" style="vertical-align:middle;"> **[Logging to console](https://github.com/KROIA/QSFML_EditorWidget/wiki/Logging)**<br>
+
+> <img src="Images/Icons/arrows.png" alt="Profiler"  width="40" style="vertical-align:middle;"> **[Profiling the application](https://github.com/KROIA/QSFML_EditorWidget/wiki/Profiling)**<br>
 
 
 

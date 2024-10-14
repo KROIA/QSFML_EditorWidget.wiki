@@ -24,7 +24,7 @@ This library is used to create simulations or simple games. It doesn't have all 
 </td>
 <td>
 <div align="center">
-    <img src="Images/LightSim.gif" > 
+    <img src="Images/Lightsim.gif" > 
 </div>
 </td>
 </tr>

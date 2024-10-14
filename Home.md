@@ -15,6 +15,33 @@
 
 This library is used to create simulations or simple games. It doesn't have all the advanced features that a modern game engine supports, but it is designed to be simple and easy. The idea behind this project is to have a tool that can be used to create simulation environments for AI-based simulations.
 
+<table>
+<tr>
+<td>
+<div align="center">
+    <img src="Images/Gravity.gif" > 
+</div>
+</td>
+<td>
+<div align="center">
+    <img src="Images/LightSim.gif" > 
+</div>
+</td>
+</tr>
+<tr>
+<td>
+<div align="center">
+    <img src="Images/Pendulum.gif" > 
+</div>
+</td>
+<td>
+<div align="center">
+    <img src="Images/CollisionExample.gif" > 
+</div>
+</td>
+</tr>
+</table>
+
 ## Features
 * Easy integration into a QT widget
 * GameObjects organized in a tree structure
@@ -47,3 +74,8 @@ This will build all targets and copies the nessesarry QT dll's to the build dire
 > <img src="Images/Icons/car.png" alt="Icon"  width="30" style="vertical-align:middle;"> **[GameObject](https://github.com/KROIA/QSFML_EditorWidget/wiki/GameObject)**<br>
 
 > <img src="Images/Icons/Components.png" alt="Icon"  width="30" style="vertical-align:middle;"> **[Component](https://github.com/KROIA/QSFML_EditorWidget/wiki/Component)**<br>
+
+
+
+
+

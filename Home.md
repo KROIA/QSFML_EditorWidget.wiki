@@ -59,10 +59,10 @@ This library is used to create simulations or simple games. It doesn't have all 
 ## Installation
 #### Dependencies
 
-* <img src="Images/Icons/arrows.png" alt="Easy Profiler"  width="40" style="vertical-align:middle;"> [easy_profiler](https://github.com/yse/easy_profiler.git) to enable performace profiling<br>
-* <img src="Images/Icons/chat.png" alt="Logger"  width="40" style="vertical-align:middle;"> [Logger](https://github.com/KROIA/Logger.git) to create log messages to the console<br>
-* <img src="Images/Icons/sfml-icon-small.png" alt="SFML"  width="40" style="vertical-align:middle;"> [SFML](https://github.com/SFML/SFML.git) as graphics library<br>
-* <img src="Images/Icons/QT.png" alt="QT Framework"  width="40" style="vertical-align:middle;"> [Qt Framework](https://www.qt.io/download-dev) and [Qt VisualStudio Tools](https://marketplace.visualstudio.com/items?itemName=TheQtCompany.QtVisualStudioTools2022)<br>
+* <a href="https://github.com/yse/easy_profiler"><img src="Images/Icons/arrows.png" alt="Easy Profiler"  width="40" style="vertical-align:middle;"></a> [easy_profiler](https://github.com/yse/easy_profiler) to enable performace profiling<br>
+* <a href="https://github.com/KROIA/Logger"><img src="Images/Icons/chat.png" alt="Logger"  width="40" style="vertical-align:middle;"> [Logger](https://github.com/KROIA/Logger)</a> to create log messages to the console<br>
+* <a href="https://github.com/SFML/SFML"><img src="Images/Icons/sfml-icon-small.png" alt="SFML"  width="40" style="vertical-align:middle;"></a> [SFML](https://github.com/SFML/SFML) as graphics library<br>
+* <a href="https://www.qt.io/download-dev"><img src="Images/Icons/QT.png" alt="QT Framework"  width="40" style="vertical-align:middle;"></a> [Qt Framework](https://www.qt.io/download-dev) and [Qt VisualStudio Tools](https://marketplace.visualstudio.com/items?itemName=TheQtCompany.QtVisualStudioTools2022)<br>
 
 Download this repository and open the root CMakeLists.txt Project with Visual Studio.<br>
 After CMake has configured the Project, press **build->install**.<br>
@@ -71,15 +71,17 @@ This will build all targets and copies the nessesarry QT dll's to the build dire
 ## How to use
 #### Learn more about the most important classes:
 
-> <img src="Images/Icons/gears.png" alt="Scene"  width="30" style="vertical-align:middle;"> **[Scene](https://github.com/KROIA/QSFML_EditorWidget/wiki/Scene)**<br>
+<a href="">
 
-> <img src="Images/Icons/car.png" alt="GameObject"  width="30" style="vertical-align:middle;"> **[GameObject](https://github.com/KROIA/QSFML_EditorWidget/wiki/GameObject)**<br>
+> <a href="https://github.com/KROIA/QSFML_EditorWidget/wiki/Scene"><img src="Images/Icons/gears.png" alt="Scene"  width="30" style="vertical-align:middle;"></a> **[Scene](https://github.com/KROIA/QSFML_EditorWidget/wiki/Scene)**<br>
 
-> <img src="Images/Icons/Components.png" alt="Components"  width="30" style="vertical-align:middle;"> **[Component](https://github.com/KROIA/QSFML_EditorWidget/wiki/Component)**<br>
+> <a href="https://github.com/KROIA/QSFML_EditorWidget/wiki/GameObject"><img src="Images/Icons/car.png" alt="GameObject"  width="30" style="vertical-align:middle;"></a> **[GameObject](https://github.com/KROIA/QSFML_EditorWidget/wiki/GameObject)**<br>
 
-> <img src="Images/Icons/chat.png" alt="Logger"  width="30" style="vertical-align:middle;"> **[Logging to console](https://github.com/KROIA/QSFML_EditorWidget/wiki/Logging)**<br>
+> <a href="https://github.com/KROIA/QSFML_EditorWidget/wiki/Component"><img src="Images/Icons/Components.png" alt="Components"  width="30" style="vertical-align:middle;"></a> **[Component](https://github.com/KROIA/QSFML_EditorWidget/wiki/Component)**<br>
 
-> <img src="Images/Icons/arrows.png" alt="Profiler"  width="30" style="vertical-align:middle;"> **[Profiling the application](https://github.com/KROIA/QSFML_EditorWidget/wiki/Profiling)**<br>
+> <a href="https://github.com/KROIA/QSFML_EditorWidget/wiki/Logging"><img src="Images/Icons/chat.png" alt="Logger"  width="30" style="vertical-align:middle;"></a> **[Logging to console](https://github.com/KROIA/QSFML_EditorWidget/wiki/Logging)**<br>
+
+> <a href="https://github.com/KROIA/QSFML_EditorWidget/wiki/Profiling"><img src="Images/Icons/arrows.png" alt="Profiler"  width="30" style="vertical-align:middle;"></a> **[Profiling the application](https://github.com/KROIA/QSFML_EditorWidget/wiki/Profiling)**<br>
 
 
 

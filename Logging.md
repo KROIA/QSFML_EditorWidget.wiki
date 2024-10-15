@@ -4,11 +4,21 @@
 
 ---
 
-Logging is based on the [Logger library](https://github.com/KROIA/Logger). Visit it to learn it in detail.
+ - [Open a Console](#open-a-console)
+   - [Native Console View](#native-console-view)
+   - [Qt Console View](#qt-console-view)
+   - [Qt Tree Console View](#qt-tree-console-view)
+   - [Plot to File](#plot-to-file)
+ - [Logging in a GameObject](#logging-in-a-gameobject)
+ - [Logging in a Component](#logging-in-a-component)
+
+ ---
+
+> <a href="https://github.com/KROIA/Logger"><img src="Images/Icons/external-link.png" alt="Logger Library Repository" style="vertical-align:middle;" width="40"></a> Logging is based on the [Logger library](https://github.com/KROIA/Logger). Visit it to learn it in detail.
 
 ## Open a Console 
 
-#### Native console view
+#### Native Console View
 The simplest console is the native console view. It's just a black console window.
 To be able to receive log messages, a instance of the console view must be created.
 Call this code in the constructor of your `MainWindow` or the `main.cpp`.
@@ -18,14 +28,15 @@ Log::UI::NativeConsoleView::createStaticInstance();
 Log::UI::NativeConsoleView::getStaticInstance()->show();
 ```
 
-#### QT Console view
+#### Qt Console View
 You can add a Qt Widget based console, for example:
 
 ```c++
 Log::UI::QConsoleView::createStaticInstance();
 Log::UI::QConsoleView::getStaticInstance()->show();
 ```
-or
+
+#### Qt Tree Console View
 ```c++
 Log::UI::QTreeConsoleView::createStaticInstance();
 Log::UI::QTreeConsoleView::getStaticInstance()->show();

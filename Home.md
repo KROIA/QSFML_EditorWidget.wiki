@@ -11,7 +11,9 @@
 
 
 ## About
-> <img src="Images/Icons/bookshelf.png" alt="QT_cmake_library_template"  width="40" style="vertical-align:middle;"> This library was created using the [library template](https://github.com/KROIA/QT_cmake_library_template)
+
+> <a href="https://github.com/KROIA/Logger"><img src="Images/Icons/bookshelf.png" alt="Library Template Repository" style="vertical-align:middle;" width="40"></a> This library was created using the [library template](https://github.com/KROIA/QT_cmake_library_template)
+
 
 This library is used to create simulations or simple games. It doesn't have all the advanced features that a modern game engine supports, but it is designed to be simple and easy. The idea behind this project is to have a tool that can be used to create simulation environments for AI-based or physics simulations.
 
@@ -77,7 +79,7 @@ This will build all targets and copies the nessesarry QT dll's to the build dire
 
 > <img src="Images/Icons/chat.png" alt="Logger"  width="30" style="vertical-align:middle;"> **[Logging to console](https://github.com/KROIA/QSFML_EditorWidget/wiki/Logging)**<br>
 
-> <img src="Images/Icons/arrows.png" alt="Profiler"  width="40" style="vertical-align:middle;"> **[Profiling the application](https://github.com/KROIA/QSFML_EditorWidget/wiki/Profiling)**<br>
+> <img src="Images/Icons/arrows.png" alt="Profiler"  width="30" style="vertical-align:middle;"> **[Profiling the application](https://github.com/KROIA/QSFML_EditorWidget/wiki/Profiling)**<br>
 
 
 

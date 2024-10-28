@@ -42,6 +42,18 @@ This library is used to create simulations or simple games. It doesn't have all 
 </div>
 </td>
 </tr>
+<tr>
+<td>
+<div align="center">
+    <img src="Images/TileMap.gif" > 
+</div>
+</td>
+<td>
+<div align="center">
+    <img src="Images/PathFinder.gif" > 
+</div>
+</td>
+</tr>
 </table>
 
 ## Features
@@ -141,7 +153,7 @@ int main(int argc, char* argv[])
 
 > <a href="https://github.com/KROIA/QSFML_EditorWidget/wiki/Profiling"><img src="Images/Icons/arrows.png" alt="Profiler"  width="30" style="vertical-align:middle;"></a> **[Profiling the application](https://github.com/KROIA/QSFML_EditorWidget/wiki/Profiling)**<br>
 
-> <a href="https://github.com/KROIA/QSFML_EditorWidget/wiki/ImGuiIntegration"><img src="Images/Icons/ui-design.png" alt="ImGui"  width="30" style="vertical-align:middle;"></a> **[Using EA STL](https://github.com/KROIA/QSFML_EditorWidget/wiki/ImGuiIntegration)**<br>
+> <a href="https://github.com/KROIA/QSFML_EditorWidget/wiki/ImGuiIntegration"><img src="Images/Icons/ui-design.png" alt="ImGui"  width="30" style="vertical-align:middle;"></a> **[Im Gui Integration](https://github.com/KROIA/QSFML_EditorWidget/wiki/ImGuiIntegration)**<br>
 
 > <a href="https://github.com/KROIA/QSFML_EditorWidget/wiki/Profiling"><img src="Images/Icons/ea.png" alt="EA STL"  width="30" style="vertical-align:middle;"></a> **[Using EA STL](https://github.com/KROIA/QSFML_EditorWidget/wiki/eastlIntegration)**<br>
 

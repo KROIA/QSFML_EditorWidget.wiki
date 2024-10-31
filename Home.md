@@ -72,6 +72,11 @@ This library is used to create simulations or simple games. It doesn't have all 
 
 
 ## Installation
+This Project is CMake based, you need to install CMake and QT5 with the MSVC compiler.
+After that, download this repository and open the root CMakeLists.txt Project with Visual Studio.<br>
+CMake will automaticly download the dependencies for this library.
+After CMake has configured the Project, press **build->install**.<br>
+This will build all targets and copies the nessesarry QT dll's to the build directory. 
 #### Dependencies
 
 * <a href="https://github.com/yse/easy_profiler"><img src="Images/Icons/arrows.png" alt="Easy Profiler"  width="40" style="vertical-align:middle;"></a> [easy_profiler](https://github.com/yse/easy_profiler) to enable performace profiling<br>
@@ -82,10 +87,6 @@ This library is used to create simulations or simple games. It doesn't have all 
 * <a href="https://github.com/ocornut/imgui"><img src="Images/Icons/ui-design.png" alt="SFML"  width="40" style="vertical-align:middle;"></a> [ImGui](https://github.com/ocornut/imgui) as additional UI extention<br>
 * <a href="https://github.com/electronicarts/EASTL"><img src="Images/Icons/ea.png" alt="SFML"  width="40" style="vertical-align:middle;"></a> [EA STL](https://github.com/electronicarts/EASTL) faster container tamplates<br>
 * <a href="https://github.com/Auburn/FastNoiseLite"><img src="Images/Icons/wurfel.png" alt="SFML"  width="40" style="vertical-align:middle;"></a> [FastNoiseLite](https://github.com/Auburn/FastNoiseLite) a fast portable noise library <br>
-
-Download this repository and open the root CMakeLists.txt Project with Visual Studio.<br>
-After CMake has configured the Project, press **build->install**.<br>
-This will build all targets and copies the nessesarry QT dll's to the build directory. 
 
 ## How to use
 ### Quickstart

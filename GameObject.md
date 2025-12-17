@@ -4,7 +4,7 @@
 > <img src="Images/Icons/car.png" alt="TitleImage"  width="100" style="vertical-align:middle;"> 
 
 ---
-- [Hirarchy](#hirarchy)
+- [Hierarchy](#hierarchy)
 - [Predefined GameObjects](#predefined-gameobjects)
 - [Create custom GameObjects](#create-custom-gameobjects)
   - [MinimalObject](#minimalobject)
@@ -18,11 +18,11 @@
 - [Cloning objects](#cloning-objects)
 
 
-## Hirarchy
+## Hierarchy
 
 <picture>
-    <source align="center" media="(prefers-color-scheme: dark)" srcset="Images/ObjectHirarchyDM.png" width="400">
-    <img align="center" alt="a" src="Images/ObjectHirarchyLM.png" width="400">
+    <source align="center" media="(prefers-color-scheme: dark)" srcset="Images/ObjectHierarchyDM.png" width="400">
+    <img align="center" alt="a" src="Images/ObjectHierarchyLM.png" width="400">
 </picture><br>
 
 A **GameObject** is the base class for any object that gets added to the Scene.
